@@ -43,7 +43,7 @@ Pneumonia-Detection/
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/FA23029/Pneumonia-Detection.git
 
 cd Pneumonia-Detection
 
@@ -51,10 +51,6 @@ pip install -r requirements.txt
 
 python app.py
 ```
-
-## Screenshots
-
-(Add screenshots of your homepage, prediction result, and Grad-CAM visualization here.)
 
 ## Disclaimer
 
